@@ -1,0 +1,26 @@
+
+
+.start-project-btn {
+  background: linear-gradient(135deg, #9cf7c9 40%, #b1f5b1 70%);
+  color: black;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+}
+
+.start-project-btn .arrow {
+  margin-left: 8px;
+  font-size: 1.1rem;
+}
+
+
+.navbar-toggler:focus,
+.navbar-toggler:active {
+  outline: none !important;
+  box-shadow: none !important;
+}

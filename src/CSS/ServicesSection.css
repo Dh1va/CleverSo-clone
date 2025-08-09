@@ -1,0 +1,43 @@
+.service-subtext {
+  font-size: 15px;
+  font-weight: 600;
+  margin-top: 0.5rem;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+  line-height: 30px;
+}
+
+.service-card {
+  transition: transform 0.3s ease;
+  cursor: pointer;
+  height: 450px; 
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.service-card:hover {
+  transform: scale(1.05);
+  background: orange
+}
+
+
+
+.seo-card {
+  background: #4ac68c
+}
+
+.web-card {
+  background:#5bb1ec
+}
+
+@media (max-width: 768px) {
+  .service-card {
+    padding: 20px;
+    font-size: 14px;
+    height: 306px;
+  }
+  
+}

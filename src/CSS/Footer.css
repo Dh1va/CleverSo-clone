@@ -1,0 +1,50 @@
+.footer {
+  position: relative;
+  min-height: 100vh;
+  background-color: #000; /* solid black base */
+  opacity: 1;
+  padding-top: 100px;
+  overflow: hidden;
+  z-index: 1;
+}
+.footer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+
+
+  background-image: url('../assets/images/hero-bg.webp');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  opacity: 0.75;
+  z-index: 1;
+}
+.footer h1 {
+  position: relative;
+  z-index: 2;
+  color: white;
+}
+
+.call-btn{
+  background: linear-gradient(135deg, #7ae4af 40%, #68f368 70%);
+  color: black;
+  border: none;
+  padding: 15px 60px;
+}
+.book-btn{
+  background: white;
+  color: black;
+  border: none;
+  padding: 15px 60px;
+}
+.no-wrap{
+    white-space: nowrap;
+}
+.subtext{
+    color: #949393;
+}

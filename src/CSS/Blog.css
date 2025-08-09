@@ -1,0 +1,10 @@
+.blog{
+    margin-top: 200px;
+    margin-bottom: 200px;
+}
+.subtext{
+      color: #949393; 
+}
+.no-wrap{
+    white-space: nowrap;
+}
