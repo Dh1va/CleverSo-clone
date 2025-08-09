@@ -6,7 +6,7 @@ import Home from './pages/Home';
 import OurWork from './pages/OurWork';
 import Blog from './pages/Blog';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
-import About from './pages/about';
+import About from './pages/About';
 
 function App() {
   return (
